@@ -28,36 +28,36 @@
 All user interface screenshots are located within the `UI Screenshots` directory of the project repository as verified in `sss.PNG`.
 
 ### 🔐 Authentication
-* **Login Screen (`login.png`):** The introductory secure portal featuring user login fields, an "About" section, and a contribution layout.
+* **Login Screen (`login.PNG`):** The introductory secure portal featuring user login fields, an "About" section, and a contribution layout.
   
-  ![Login Page](UI%20Screenshots/login.png)
+  ![Login Page](UI%20Screenshots/login.PNG)
 
-* **Sign Up Screen (`signup.png`):** A comprehensive registration form allowing new users to cleanly input their profile credentials and set up a new account.
+* **Sign Up Screen (`signup.PNG`):** A comprehensive registration form allowing new users to cleanly input their profile credentials and set up a new account.
   
-  ![Sign Up Page](UI%20Screenshots/signup.png)
+  ![Sign Up Page](UI%20Screenshots/signup.PNG)
 
 ### 🧭 Dashboard & Profile
-* **Main Dashboard (`dashboard.png`):** The primary navigational hub routing users directly to available rentals, listing portals, and profile controls.
+* **Main Dashboard (`dashboard.PNG`):** The primary navigational hub routing users directly to available rentals, listing portals, and profile controls.
   
-  ![Dashboard](UI%20Screenshots/dashboard.png)
+  ![Dashboard](UI%20Screenshots/dashboard.PNG)
 
-* **Profile Management (`profile.png`):** A centralized system to check listed assets, rented vehicles, modify account data, or delete the profile.
+* **Profile Management (`profile.PNG`):** A centralized system to check listed assets, rented vehicles, modify account data, or delete the profile.
   
-  ![Profile](UI%20Screenshots/profile.png)
+  ![Profile](UI%20Screenshots/profile.PNG)
 
 ### 🚗 Marketplace & Listings
-* **Rental Post Form (`rent post.png`):** A structured layout allowing car owners to quickly input vehicle parameters, set prices, and upload visual media.
+* **Rental Post Form (`rent post.PNG`):** A structured layout allowing car owners to quickly input vehicle parameters, set prices, and upload visual media.
   
-  ![Rent Post](UI%20Screenshots/rent%20post.png)
+  ![Rent Post](UI%20Screenshots/rent%20post.PNG)
 
-* **Rental Listings Browser (`rent list.png`):** A comprehensive marketplace catalog featuring a built-in filter panel to narrow down cars by model, area, and specific rental intervals.
+* **Rental Listings Browser (`rent list.PNG`):** A comprehensive marketplace catalog featuring a built-in filter panel to narrow down cars by model, area, and specific rental intervals.
   
-  ![Rent List](UI%20Screenshots/rent%20list.png)
+  ![Rent List](UI%20Screenshots/rent%20list.PNG)
 
 ### 🔔 Operations Hub
-* **Notification Window (`notification.png`):** An actionable management panel designed for car owners to accept or decline incoming ride request offers seamlessly.
+* **Notification Window (`notification.PNG`):** An actionable management panel designed for car owners to accept or decline incoming ride request offers seamlessly.
   
-  ![Notification Frame](UI%20Screenshots/notification.png)
+  ![Notification Frame](UI%20Screenshots/notification.PNG)
 
 ---
 
@@ -96,7 +96,7 @@ All user interface screenshots are located within the `UI Screenshots` directory
 
 ### Execution
 1. Clone or download the repository to your local machine.
-2. Ensure the `UI Screenshots` folder remains intact with all `.png` assets placed correctly relative to the project root directory.
+2. Ensure the `UI Screenshots` folder remains intact with all `.PNG` assets placed correctly relative to the project root directory.
 3. Compile the main Java entry framework.
 4. Run the application main file to launch the **Rent A Ride** graphical user interface.
 
