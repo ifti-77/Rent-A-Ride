@@ -1,0 +1,45 @@
+ifti@1
+Car1
+2
+25,000
+Daily
+Pickup
+Pickup
+D:\My Java Projects\Rent A Ride\UI Screenshots\car 1.png
+====
+ifti@1
+car2
+5
+50,000
+Monthly
+Pickup
+Barishal
+D:\My Java Projects\Rent A Ride\UI Screenshots\car 2.png
+====
+ifti@1
+car5
+2
+35,000
+Daily
+Pickup
+Dhaka
+D:\My Java Projects\Rent A Ride\UI Screenshots\car 3.png
+====
+ifti@1
+car6
+5
+12,200
+Weekly
+Delivered
+Dhaka
+D:\My Java Projects\Rent A Ride\UI Screenshots\car 4.png
+====
+new1
+new car1
+5
+300,000
+Weekly
+Pickup
+Pickup
+D:\My Java Projects\Rent A Ride\UI Screenshots\car 4.png
+====

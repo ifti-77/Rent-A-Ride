@@ -1,0 +1,5 @@
+Greetings! I am Eshraque Jabid Ifti, a Computer Science and Engineering (CSE) student at the American International University, Bangladesh. 
+"Rent A Ride" marks my debut project on Git, showcasing my passion for software development and user interface design.
+"Rent A Ride" is not just a transportation application; it's a reflection of my dedication, 
+skills, and the journey of a CSE student exploring the world of software development. 
+I invite you to experience the application and witness the passion and craftsmanship embedded in every line of code.
